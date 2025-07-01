@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+mysql-connector-python  # or psycopg2-binary for Postgres
+langchain
+langchain-groq
+python-dotenv
