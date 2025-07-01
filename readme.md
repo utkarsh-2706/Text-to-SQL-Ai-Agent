@@ -35,21 +35,26 @@ An AI-powered chatbot that understands natural language questions and generates 
 
 ## 📂 Project Structure
 
+```
 SQL-AI-Chatbot/
 ├── backend/
 │ ├── main.py
 │ ├── query_agent.py
+| ├── db_connector.py
+| ├── .env
 │ └── requirements.txt
 ├── frontend/
 │ ├── src/
 │ │ ├── App.jsx
 │ │ ├── App.css
+| | ├── ChatWindow.jsx
+| | ├── index.js
 │ │ └── api.js
 │ ├── public/
 │ └── package.json
 ├── .gitignore
 └── README.md
-
+```
 
 ---
 
@@ -67,12 +72,11 @@ SQL-AI-Chatbot/
 
 ### ⚙️ Backend Setup (FastAPI + LangChain + Groq)
 
-```bash
-cd backend
+- cd backend
 
 # Create and activate virtual environment
-python -m venv venv
-venv\Scripts\activate  # (or source venv/bin/activate on macOS/Linux)
+- python -m venv venv
+- venv\Scripts\activate  # (or source venv/bin/activate on macOS/Linux)
 
 # Install dependencies
 pip install -r requirements.txt
@@ -97,33 +101,19 @@ npm install
 npm start
 Frontend is served at: http://localhost:3000
 
-🧠 Coming Soon
- Add memory for better contextual follow-ups
+### 🧠 Coming Soon
+ 
+ - Add memory for better contextual follow-ups
+ - Natural language table exploration (describe artist)
+ - Charts/graphs for numerical results
+ - Authentication & user chat history
 
- Natural language table exploration (describe artist)
 
- Charts/graphs for numerical results
-
- Authentication & user chat history
-
- Docker deployment
-
- Hosted public demo
-
-📦 Chinook Sample DB Info
+## 📦 Chinook Sample DB Info
 Download MySQL .sql version here:
 🔗 https://github.com/lerocha/chinook-database
 
-Use MySQL Workbench or command line to import.
 
-🙌 Credits
-LangChain
 
-Groq
-
-FastAPI
-
-Chinook DB
-
-Built with 💚 by Utkarsh Sharma
+## Built with 💚 by Utkarsh Sharma
 
