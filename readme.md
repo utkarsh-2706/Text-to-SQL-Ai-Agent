@@ -16,12 +16,6 @@ An AI-powered chatbot that understands natural language questions and generates 
 
 ---
 
-## 📸 Demo
-
-![Screenshot](https://your-screenshot-url-if-any.com)
-
----
-
 ## 🏗️ Tech Stack
 
 | Layer       | Technology                 |
@@ -116,4 +110,5 @@ Download MySQL .sql version here:
 
 
 ## Built with 💚 by Utkarsh Sharma
+
 
